@@ -87,28 +87,8 @@ footer{text-align:center;background:#102d24;color:#d7e4db;padding:20px;font-size
 .tailor-cta .btn{background:#c69b54;color:#183d32}
 
 </style>
-<style>
-/* Require a desktop-width browser layout before showing the shop website. */
-#desktopNotice{display:none;position:fixed;inset:0;z-index:99999;background:#f7f4ec;color:#183d32;
-  align-items:center;justify-content:center;padding:24px;text-align:center;font-family:system-ui,"Noto Sans Bengali","Hind Siliguri",sans-serif}
-#desktopNotice .notice-card{max-width:430px;background:#fff;border:1px solid #e5e0d5;border-radius:18px;padding:28px 22px;box-shadow:0 12px 35px #183d3218}
-#desktopNotice h2{margin:0 0 12px;font-size:24px}
-#desktopNotice p{line-height:1.8;color:#52645a;margin:8px 0}
-#desktopNotice strong{color:#183d32}
-body.desktop-required > :not(#desktopNotice){display:none!important}
-body.desktop-required #desktopNotice{display:flex}
-</style>
-
 </head>
 <body>
-<div id="desktopNotice" role="alert">
-  <div class="notice-card">
-    <h2>Desktop Mode চালু করুন</h2>
-    <p>হাবিব ক্লোথ স্টোরের ওয়েবসাইটটি ভালোভাবে দেখতে ব্রাউজারের <strong>Desktop site</strong> চালু করতে হবে।</p>
-    <p><strong>Chrome:</strong> উপরের ডান পাশের ⋮ মেনু চাপুন, তারপর <strong>Desktop site</strong> নির্বাচন করুন।</p>
-    <p>এরপর পেজটি আবার লোড করুন। ধন্যবাদ।</p>
-  </div>
-</div>
 <div class="top">গজ কাপড় ৬০ টাকা গজ • রেডিমেড পোশাক • সাশ্রয়ী দাম</div>
 <header><div class="nav">
   <a class="brand" href="#">HABIB CLOTH STORE<small>হাবিব ক্লোথ স্টোর</small></a>
@@ -176,12 +156,5 @@ function order(product){
  window.open('https://wa.me/8801869206039?text='+encodeURIComponent(message),'_blank','noopener');
 }
 document.getElementById('year').textContent = new Date().getFullYear();
-
-// Mobile-width layouts are blocked until the browser requests a desktop-width site.
-function checkDesktopLayout(){
-  document.body.classList.toggle('desktop-required', window.innerWidth < 760);
-}
-checkDesktopLayout();
-window.addEventListener('resize', checkDesktopLayout);
 </script>
 </body></html>
